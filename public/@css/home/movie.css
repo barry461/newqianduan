@@ -1,0 +1,270 @@
+
+
+.mv-review-site {
+    padding-top: 3rem;
+}
+
+.mv-review {
+    background: #171923;
+    border-radius: 1rem;
+    height: calc(100% - 2rem);
+}
+
+.mv-review .img-box {
+    margin-bottom: 0;
+}
+
+.mv-review .title {
+    width: 100%;
+    white-space: inherit;
+    position: relative;
+    max-width: none;
+}
+
+.mv-review .detail .code {
+    color: #ffbc01;
+    background-color: #171923;
+}
+
+.mv-review .detail .code:hover {
+    color: #ffbc01;
+}
+
+.mv-review .sub-title {
+    color: rgba(255, 255, 255, .8);
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mv-review .detail .title .text {
+    color: #fff;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mv-review .detail {
+    padding: 1.2rem;
+}
+
+.mv-review.mb-e-20 .img-box a {
+    display: block;
+    padding-bottom: 50.47%;
+}
+
+.mv-review-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1.2rem 0 0.4rem;
+}
+
+.mv-review-header .mv-review-title-box {
+    margin: 0;
+}
+
+.mv-review-header-title {
+    font-size: 1.2rem;
+    color: #fff;
+    font-weight: 700;
+    margin: 0;
+}
+
+.mv-review-intro {
+    color: rgba(255, 255, 255, .65);
+    font-size: 0.7rem;
+    line-height: 1.8;
+    margin-bottom: 1.2rem;
+    padding: 0 0.5rem;
+}
+
+.mv-review-intro-label {
+    font-size: 0.85rem;
+    color: #fff;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.mv-review-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.3333rem;
+}
+
+.mv-review-card {
+    background: #171923;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    height: 100%;
+}
+
+.mv-review-card:hover {
+    transform: translateY(-0.1333rem);
+}
+
+.mv-review-card-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    height: 100%;
+}
+
+.mv-review-card-cover {
+    position: relative;
+    width: 100%;
+    padding-bottom: 50.47%;
+    overflow: hidden;
+    background: #161a26;
+    margin-bottom: 0;
+}
+
+.mv-review-card-cover img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.mv-review-card:hover .mv-review-card-cover img {
+    transform: scale(1.03);
+}
+
+.mv-review-card-body {
+    padding: 1.2rem;
+}
+
+.mv-review-card-title {
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem;
+    width: 100%;
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.5;
+}
+
+.mv-review-card:hover .mv-review-card-title {
+    color: #ffbc01;
+}
+
+.mv-review-card-desc {
+    color: rgba(255, 255, 255, .8);
+    font-size: 0.7rem;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.6;
+}
+
+.mv-review-list-wrapper {
+    margin-bottom: 2rem;
+}
+
+@media (max-width: 51.2rem) {
+    .mv-review-site {
+        padding-top: 0.1rem;
+    }
+
+    .mv-review-site .title-with-avatar h1 {
+        font-size: 1.6rem;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+    .mv-review-site .title-with-avatar .title-box {
+        margin: 1.5rem;
+    }
+    .mv-review-site .tab_desc h2 {
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin: 0 0 0.5rem 0;
+        line-height: 1.4;
+    }
+    .mv-review-site .tab_desc {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.8);
+        margin-bottom: 1.5rem;
+    }
+
+    .mv-review-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.2rem;
+    }
+
+    .mv-review-header-title {
+        font-size: 1.6rem;
+    }
+
+    .mv-review-card-title {
+        font-size: 1.4rem;
+    }
+
+    .mv-review-card-desc {
+        font-size: 1.1rem;
+    }
+
+    .mv-review-intro {
+        font-size: 1.2rem;
+    }
+
+    .mv-review-intro-label {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 29.8667rem) {
+    .mv-review-site {
+        padding-top: 0.1rem;
+    }
+
+    .mv-review-grid {
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+    }
+
+    .mv-review-header-title {
+        font-size: 1.8rem;
+    }
+
+    .mv-review-card-title {
+        font-size: 1.6rem;
+    }
+
+    .mv-review-card-desc {
+        font-size: 1.2rem;
+    }
+
+    .mv-review-intro {
+        font-size: 1.2rem;
+    }
+
+    .mv-review-intro-label {
+        font-size: 1.3rem;
+    }
+}
+
+
+@media (min-width: 51.21rem) {
+    .mv-review-site .tab_desc h2.h3-md {
+        font-size: 1.6rem;
+    }
+}

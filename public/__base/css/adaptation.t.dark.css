@@ -1,0 +1,170 @@
+/* 主题切换/夜间模式 */
+
+html[theme='dark'] {
+	/* 基础配置 start */
+	--body-color: #fff;
+	--base-background: #151618;
+	--header-background: #1C1C1C;
+	--p-text-color: #fff;
+	--a-text-color: #fff;
+	--original-grey:#888;
+	--text-color: #efefef;
+	--text-color-f: #fff;
+	--text-color-white: #fff;
+	--body-background: transparent;
+	--detail-color:#888888;
+	--theme-color:#ffca0d;
+	--text-color-black: #000;
+	/* 基础配置 end */
+
+	/* 左侧导航 start */
+	--menu-left-background: #141414;
+	--menu-left-title-color: #d9d9d9;
+	/* 左侧导航 end */
+
+	/* 头部导航 start */
+	--van-nav-bar-title-text-color: #ffffff;
+	--van-nav-bar-background: #1c1c1c;
+	--van-nav-logo-background: url(../../../@images/narbartitle@3x.png);
+	--van-nav-menu-background: url(../../../@images/menubtn@3x.png);
+	--van-nav-search-background: url(../../../@images/search@3x.png);
+	--van-nav-sign-background: url(../../../@images/sign@3x.png);
+	--list-icon-theme-image: url(../../../@images/icon-theme-dark@3x.png);
+	--van-nav-back-image: url(../images/back@3x.png);
+	--van-nav-edit-image: url(../images/icon-edit.png);
+	--van-nav-search-image: url(../images/searchbtnm@3x.png);
+	--van-nav-tg-image: url(../images/tgbtnm@3x.png);
+	--van-nav-close-image: url(../images/close@3x.png);
+	/* 头部导航 end */
+
+	/* 底部菜单 start */
+	--van-tabbar-item-text-color: #909090;
+	--van-tabbar-background: #272727;
+	--van-tabbar-item-active-color: #909090;
+	--van-tabbar-item-active-background: #221f3a;
+	/* 底部菜单 end */
+
+	/* 分页控件 start */
+	--van-pagination-item-default-color: #1f2022;
+	--van-pagination-background: #e56e43;
+	--van-pagination-item-text-color: #fff;
+	--van-pagination-item-text-color-active: #ffca0d;
+	/* 分页控件 end */
+
+	/* 浮动气泡 start */
+	--van-back-top-background: #1f1f2d;
+	/* 浮动气泡 end */
+
+	/* 滚动条 start */
+	--desktop-scrollbar-background-color: #1f1f2d;
+	--desktop-scrollbar-thumb-background-color: #272839;
+	/* 滚动条 end */
+
+	/* 情报公告 start */
+	--notice-background: #1e1f2c;
+	--notice-text-color: #fff;
+	/* 情报公告 end */
+
+	/* 宫格菜单 start */
+	--grid-background: linear-gradient(to right, #1e1f2c, #1e1f2c), linear-gradient(90deg, transparent, #fff);
+	--grid--text-color: #ffffff99;
+	/* 宫格菜单 end */
+
+	/* 数据列表 start */
+	--list-background: #1e1f2c;
+	--list-tab-title-color: #fff;
+	--list-content-state-text-color: var(--list-content-state-text-color);
+	--list-detail-state-text-color: #d9d9d9;
+	--list-border-color: #373737;
+	--list-background-video-text2: #31323e;
+	/* 数据列表 end */
+
+	/* 标签列表 start */
+	--primary-text-color: #FFBC00;
+	--primary-text-color-selected: #fff;
+	--tag-text-color: #d9d9d9;
+	--tag-background-selected: linear-gradient(270deg, #e56e43, #f18228);
+	--tag-text-color-selected: #ffffff;
+	--title-background: #3d261d;
+	/* 标签列表 end */
+
+	/*个人中心*/
+	--main-background: #222;
+	/*个人中心 end*/
+
+	/*其它*/
+	--text-color-ddd: #ddd;
+	--number-text-color: #bcbcbc;
+	--text-color-d9: #d9d9d9;
+	--box-background: #262838;
+	/*其它 end*/
+
+
+	--text-detail: #bcbbbb;
+	--tag-background: #272727;
+	--tag-text: #abb5bc;
+	--tag-text-active: #4f76f1;
+	--img-background: #272727;
+	--list-text-color: #e8e8e8;
+	--list-p-color: #88898a;
+	--footer-text: #ebeaea;
+	--footer-active-text: #4970f5;
+	/*福利详情*/
+	--fl-text: #ffffff;
+	--fl-text2: #888888;
+	--fl-text3: #EFEEEE;
+	--fl-text-bg: #212121;
+	--fl-text-border: #3d3d3d;
+	--fl-border-color: #2A2A2A;
+	--fl-border-color2: #282828;
+	--fl-button-bg: #3C72FE;
+	--fl-textarea-bg: #323232;
+	--fl-textarea-bg2: #272727;
+	--fl-list-bg: #202020;
+	--tags-bg: #CFCFCF;
+	--tags2-bg: #CFCFCF;
+	--fl-nav-active: #fff;
+	--fl-text-b: #bbb;
+	--fl-text-name: #bbb;
+	--fl-text-say: #efefef;
+	--fl-text-replay: #ffca0d;
+	--fl-border-comment: #4D4D4D;
+	--fl-text-share: #fffeb5;
+	--fl-text-share-shadow: 0 0 0.5rem #ffa500, 0 0 0.4rem #ffa500, 0 0 2rem #ffa500, 0 0 4rem #ffa500, 0 0 6rem #ff0000, 0 0 1rem #ff8d00, 0 0 9.8rem #ff0000;
+	--menu-text-active: #4f76f1;
+	--list-title-color: #efefef;
+	/*我发布的*/
+	--publish-btn-color: #efefef;
+	--publish-btn-bg: #333333;
+	--publish-btn-active-bg: #494a4c;
+	--publish-btn-avtive-color: #efefef;
+	/*在线客服*/
+	--msg-bg: #191919;
+	--msg-text-color: #b4b4b4;
+	/*登录*/
+	--login-input-bg: #212121;
+	--login-input-border: #565656;
+	--login-placeholder-color: #A1A1A1;
+	/*搜索*/
+	--search-text-color: #c2c2c2;
+	--search-bg-color: #3b3c3e;
+
+	/*nav*/
+	--dropdown-menu-bg: #1f1f2d;
+	--dropdown-menu-border: rgba(255, 255, 255, 0.05);
+	--left-menu-btn-color: #d9d9d9;
+	--left-menu-btn-bg: #10151d;
+	/*小说*/
+	--novel-title: #CFCFCF;
+	--novel-a-title: #fff;
+	--novel-body-bg: rgba(50, 50, 50, .3);
+	--nover-menu-popup-bg: #323232;
+	--nover-border-color: #464646;
+	--nover-menu-left-bg: #212121;
+	/*list*/
+	--list-row-text: #808080;
+	--list-row-btn: #2d68f8;
+	--list-tetx-color: #efefef;
+
+	--van-toast-background: rgba(0, 0, 0, 0.7)
+}

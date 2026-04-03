@@ -1,0 +1,57 @@
+
+
+.text-avatar {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    background: rgba(138, 128, 255, .18);
+    border-radius: 50%;
+    text-align: center;
+}
+
+.text-avatar-sm {
+    font-size: .8750625rem;
+    font-weight: 500;
+    height: 2rem;
+    width: 2rem;
+}
+
+.text-avatar-md {
+    font-size: 1.9933rem;
+    font-weight: 700;
+    height: 5.3333rem;
+    width: 5.3333rem;
+}
+
+@media (max-width: 51.2rem) {
+    .actress-hot-site {
+        padding-top: 0.1rem;
+    }
+
+    .actress-hot-site .content-header h1,
+    .actress-hot-site .content-header h2,
+    .actress-hot-site .title-with-avatar h1,
+    .actress-hot-site .title-with-avatar h2 {
+        font-size: 1.6rem;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+    .actress-hot-site .title-with-avatar .fs-2 {
+        font-size: 0.8667rem;
+    }
+    .actress-hot-site .title-with-avatar .title-box {
+        margin: 1.5rem;
+    }
+}
+
+@media (max-width: 29.8667rem) {
+    .actress-hot-site {
+        padding-top: 0.1rem;
+    }
+}

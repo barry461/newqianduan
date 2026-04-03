@@ -1,0 +1,193 @@
+
+
+.popular-site {
+    padding-top: 3rem;
+}
+
+@media (max-width: 51.2rem) {
+    .popular-site {
+        padding-top: 0.1rem;
+    }
+
+    .popular-site .content-header h1,
+    .popular-site .title-with-avatar h1,
+    .popular-site .popular-header-title {
+        font-size: 1.6rem;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+    .popular-site .popular-header-count,
+    .popular-site .title-with-avatar .fs-2 {
+        font-size: 0.8667rem;
+    }
+    .popular-site .popular-header .title-box {
+        margin: 1.5rem;
+    }
+    .popular-site .popular-sort-nav {
+        margin-bottom: 1rem;
+        padding-top: 1rem;
+    }
+}
+
+@media (max-width: 29.8667rem) {
+    .popular-site {
+        padding-top: 0.1rem;
+    }
+}
+
+.popular-site .title-with-avatar.popular-header {
+    flex-direction: column;
+    min-height: auto;
+}
+
+.popular-site .popular-header .title-box {
+    margin: 1rem 2.4rem;
+}
+
+.popular-site .popular-header-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #fff;
+    margin: 0;
+    line-height: 1.3;
+}
+
+.popular-site .popular-header-count {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.5);
+    margin-top: 0.4rem;
+}
+
+.popular-site .popular-sort-nav {
+    margin-top: 0;
+    margin-bottom: 2rem;
+    padding-top: 1.5rem;
+}
+
+.popular-site .popular-sort-nav .sorting-nav-list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.popular-site .popular-sort-nav .sorting-nav-list li {
+    display: inline-block;
+    margin: 0 0.8rem;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.popular-site .popular-sort-nav .sorting-nav-list li a {
+    display: inline-block;
+    padding: 0.4rem 0;
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+    font-size: 0.9rem;
+    border-bottom: 0.1333rem solid transparent;
+    border-radius: 0 0 0.1333rem 0.1333rem;
+    transition: color .3s, border-color .3s;
+}
+
+.popular-site .popular-sort-nav .sorting-nav-list li a::before {
+    display: none !important;
+}
+
+.popular-site .popular-sort-nav .sorting-nav-list li.active a {
+    color: #ffbc01;
+    border-bottom-color: #ffbc01;
+}
+
+.popular-site .popular-sort-nav .sorting-nav-list li:hover a {
+    color: rgba(255, 255, 255, 0.9);
+    border-bottom-color: rgba(255, 255, 255, 0.5);
+}
+
+.popular-site .video-card-meta {
+    font-size: 0.65rem;
+    color: rgba(255, 255, 255, 0.5);
+    margin: 0.2rem 0 0;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.popular-site .video-card-meta .meta-views::before,
+.popular-site .video-card-meta .meta-likes::before {
+    content: '';
+    display: inline-block;
+    width: 0.75rem;
+    height: 0.75rem;
+    margin-right: 0.15rem;
+    vertical-align: -0.1em;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.popular-site .video-card-meta .meta-views::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='rgba(255,255,255,0.5)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E");
+}
+
+.popular-site .video-card-meta .meta-likes::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='rgba(255,255,255,0.5)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'/%3E%3C/svg%3E");
+}
+
+@media (max-width: 51.2rem) {
+    .popular-site {
+        padding-top: 0.1rem;
+    }
+
+    .popular-site .popular-header-title {
+        font-size: 2.4rem;
+    }
+
+    .popular-site .popular-header-count {
+        font-size: 1.1rem;
+    }
+
+    .popular-site .popular-sort-nav .sorting-nav-list li a {
+        font-size: 1.1rem;
+    }
+
+    .popular-site .video-card-meta {
+        font-size: 1.1rem;
+    }
+
+    .popular-site .video-card-meta .meta-views::before,
+    .popular-site .video-card-meta .meta-likes::before {
+        width: 1.1rem;
+        height: 1.1rem;
+    }
+}
+
+@media (max-width: 29.8667rem) {
+    .popular-site {
+        padding-top: 0.1rem;
+    }
+
+    .popular-site .popular-header-title {
+        font-size: 1.8rem;
+    }
+
+    .popular-site .popular-header-count {
+        font-size: 1.2rem;
+    }
+
+    .popular-site .popular-sort-nav .sorting-nav-list li {
+        margin: 0 0.5rem;
+    }
+
+    .popular-site .popular-sort-nav .sorting-nav-list li a {
+        font-size: 0.95rem;
+    }
+
+    .popular-site .video-card-meta {
+        font-size: 1.2rem;
+    }
+
+    .popular-site .video-card-meta .meta-views::before,
+    .popular-site .video-card-meta .meta-likes::before {
+        width: 1.2rem;
+        height: 1.2rem;
+    }
+}

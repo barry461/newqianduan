@@ -1,0 +1,279 @@
+
+
+@media (max-width: 51.2rem) {
+    .actress-detail-site {
+        padding-top: 0.1rem;
+    }
+}
+
+@media (max-width: 29.8667rem) {
+    .actress-detail-site {
+        padding-top: 0.1rem;
+    }
+}
+
+.actress_card {
+    margin-top: 2rem;
+}
+
+.actress_card .actress_info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 1.07rem;
+    border-bottom: 0.1rem dashed rgba(255, 255, 255, 0.2);
+}
+
+.actress_card .actress_info .actress_info_left {
+    display: flex;
+    align-items: center;
+    gap: 1.07rem;
+}
+
+.actress_card .actress_info .actress_info_left .actress_info_avatar {
+    width: 4.67rem;
+    height: 4.67rem;
+    border-radius: 2.33rem;
+    overflow: hidden;
+}
+
+.actress_card .actress_info .actress_info_left .actress_info_avatar .actress_info_avatar_img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.actress_card .actress_info .actress_info_left .actress_info_row {
+    display: flex;
+    align-items: center;
+    gap: 1.47rem;
+    margin-top: 0.67rem;
+    font-size: 1.07rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.actress_card .actress_info .actress_info_left .actress_title {
+    color: #fff;
+    font-size: 1.18rem;
+    font-weight: 700;
+}
+
+.actress_card .actress_info .actress_info_right,
+.actress_card .actress_info .subscribe-btn {
+    width: 8.27rem;
+    height: 2.54rem;
+    text-align: center;
+    line-height: 2.54rem;
+    border-radius: 1.27rem;
+    background: #ffbc01;
+    color: #000;
+    font-weight: 600;
+    font-size: 1.07rem;
+    transition: all .3s;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.actress_card .actress_info .actress_info_right:active,
+.actress_card .actress_info .subscribe-btn:active {
+    opacity: 0.6;
+}
+
+.actress_card .actress_info .actress_info_right.subscribed,
+.actress_card .actress_info .subscribe-btn.subscribed {
+    background: transparent;
+    color: #ffbc01;
+    font-weight: 500;
+    border: 0.1rem solid #ffbc01;
+}
+
+.actress_card .actress_desc {
+    padding-top: 1.6rem;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 1.4rem;
+}
+
+.actress_card .actress_desc .actress_desc_text {
+    font-size: 0.93rem;
+}
+
+.actress-detail-site #list_videos_common_videos_list .sorting-nav li a {
+    color: rgba(255, 255, 255, 0.6) !important;
+    text-decoration: none !important;
+}
+.actress-detail-site #list_videos_common_videos_list .sorting-nav li a:visited {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+.actress-detail-site #list_videos_common_videos_list .sorting-nav li.active a {
+    color: #ffbc01 !important;
+}
+.actress-detail-site #list_videos_common_videos_list .sorting-nav li:hover a {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.actress_card .actress_info .actress_info_left .actress_info_row .tag-link {
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+}
+
+.actress_card .actress_info .actress_info_left .actress_info_row .tag-link:hover {
+    text-decoration: underline;
+}
+
+.actress_card .actress_info .actress_info_left .actress_info_row .tag-link + .tag-link::before {
+    content: '、';
+    color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 51.2rem) {
+    
+    .actress-detail-site #list_videos_common_videos_list .sorting-nav {
+        padding: 0.8rem 3rem;
+        margin-top: 0;
+        margin-bottom: 0.8rem;
+    }
+    .actress-detail-site #list_videos_common_videos_list .sorting-nav ul {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 0.075rem;
+    }
+    .actress-detail-site #list_videos_common_videos_list .sorting-nav li {
+        margin: 0;
+        flex: 1;
+        text-align: center;
+    }
+    .actress-detail-site #list_videos_common_videos_list .sorting-nav li a {
+        display: block;
+        padding: 0.3rem 0.075rem;
+        white-space: nowrap;
+    }
+
+    .actress_card .actress_info .actress_info_left .actress_info_row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.27rem;
+    }
+
+    .actress_card .actress_info .actress_info_left .actress_info_avatar {
+        width: 4.55rem;
+        height: 4.55rem;
+        border-radius: 50%;
+        overflow: hidden;
+        flex-shrink: 0;
+    }
+    .actress_card .actress_info .actress_info_left .actress_info_avatar .actress_info_avatar_img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+
+    .actress_card .actress_info .actress_info_left .actress_title {
+        font-size: 1.08rem;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+
+    .actress_card .actress_info .actress_info_left .actress_info_row {
+        font-size: 0.69rem;
+    }
+    .actress_card .actress_info .actress_info_left .actress_info_row .counts {
+        font-size: 0.67rem;
+    }
+    .actress_card .actress_info .actress_info_left .actress_info_row .tag-link {
+        font-size: 0.69rem;
+    }
+
+    .actress_card .actress_info .actress_info_right,
+    .actress_card .actress_info .subscribe-btn {
+        width: 7.8rem;
+        height: 2.2rem;
+        line-height: 2.2rem;
+        border-radius: 1.1rem;
+        margin-left: 0.5rem;
+        font-size: 0.9rem;
+    }
+
+    .actress_card .actress_desc .h3-md {
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin: 0 0 0.5rem 0;
+        line-height: 1.4;
+    }
+
+    .actress_card .actress_desc {
+        font-size: 0.9rem;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.5);
+    }
+    .actress_card .actress_desc .actress_desc_text {
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.5);
+    }
+}
+
+@media (max-width: 29.8667rem) {
+    
+    .actress-detail-site #list_videos_common_videos_list .sorting-nav {
+        padding: 0.8rem 3rem;
+        margin-top: 0;
+        margin-bottom: 0.8rem;
+    }
+    .actress-detail-site #list_videos_common_videos_list .sorting-nav ul {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 0.05rem;
+    }
+    .actress-detail-site #list_videos_common_videos_list .sorting-nav li {
+        margin: 0;
+        flex: 1;
+        text-align: center;
+    }
+    .actress-detail-site #list_videos_common_videos_list .sorting-nav li a {
+        display: block;
+        padding: 0.25rem 0.05rem;
+        white-space: nowrap;
+    }
+
+    .actress_card .actress_info .actress_info_left .actress_info_avatar {
+        width: 4.55rem;
+        height: 4.55rem;
+        border-radius: 50%;
+        flex-shrink: 0;
+    }
+    .actress_card .actress_info .actress_info_left .actress_info_avatar .actress_info_avatar_img {
+        border-radius: 50%;
+    }
+
+    .actress_card .actress_info .actress_info_left .actress_title {
+        font-size: 1.15rem;
+    }
+
+    .actress_card .actress_info .actress_info_left .actress_info_row,
+    .actress_card .actress_info .actress_info_left .actress_info_row .counts {
+        font-size: 0.77rem;
+    }
+    .actress_card .actress_info .actress_info_left .actress_info_row .tag-link {
+        font-size: 0.73rem;
+    }
+
+    .actress_card .actress_info .actress_info_right,
+    .actress_card .actress_info .subscribe-btn {
+        width: 7.8rem;
+        height: 2.2rem;
+        line-height: 2.2rem;
+        border-radius: 1.1rem;
+        margin-left: 0.5rem;
+        font-size: 0.9rem;
+    }
+
+    .actress_card .actress_desc .h3-md {
+        font-size: 1.1rem;
+    }
+    .actress_card .actress_desc .actress_desc_text {
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.5);
+    }
+}

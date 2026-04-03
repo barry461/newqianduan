@@ -1,0 +1,179 @@
+.video-detail-site .info-header .header-left > h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.video-detail-site .info-header h6 {
+    font-size: 0.9333rem;
+    font-weight: 500;
+}
+
+.video-detail-site .jav-detail-tags,
+.video-detail-site .jav-detail-tags a {
+    font-size: 0.9333rem;
+}
+
+.video-detail-site .jav-detail-des h2.h3-md {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 0.375rem;
+}
+.video-detail-site .jav-detail-des .points-times.pt-e-25 {
+    padding-top: 0.833rem !important;
+}
+.video-detail-site .jav-detail-des p.jav-detail-intro-text {
+    margin-top: 0;
+}
+
+.video-detail-site .jav-detail-des {
+    font-size: 0.953rem;
+}
+
+.video-detail-site .jav-detail-meta {
+    font-size: 0.8rem;
+    text-align: left;
+}
+
+.video-detail-site .btn-action,
+.video-detail-site .btn-action span {
+    font-size: 0.9333rem;
+}
+
+@media (max-width: 51.2rem) {
+    .video-detail-site {
+        padding-top: 0.1rem;
+    }
+    .video-detail-site .info-header .header-left > h1 {
+        font-size: 1.1rem;
+        line-height: 1.35;
+    }
+    .video-detail-site .jav-detail-des h2.h3-md {
+        font-size: 1.115rem;
+        margin-bottom: 0.375rem;
+    }
+    .video-detail-site .jav-detail-des {
+        font-size: 0.92rem;
+        line-height: 1.65;
+        padding: 1.5rem 1rem 1.75rem;
+    }
+    .video-detail-site .jav-detail-des p,
+    .video-detail-site .jav-detail-des .jav-detail-intro-text,
+    .video-detail-site .jav-detail-des .markdown-body,
+    .video-detail-site .jav-detail-des .points-times {
+        font-size: 0.92rem;
+        line-height: 1.65;
+    }
+    .video-detail-site .jav-detail-tags,
+    .video-detail-site .jav-detail-tags a {
+        font-size: 0.95rem;
+    }
+    .video-detail-site .jav-detail-tags a {
+        height: auto;
+        min-height: 2rem;
+        padding: 0.32rem 0.75rem;
+        border-radius: 0.5rem;
+    }
+    .video-detail-site .info-header h6 {
+        font-size: 0.875rem;
+    }
+}
+
+@media (max-width: 29.8667rem) {
+    .video-detail-site {
+        padding-top: 0.1rem;
+    }
+}
+
+#playerad0,
+#playerad3 {
+    display: none;
+}
+
+.jav-detail-tags {
+    color: #fff;
+}
+
+.comment-list .alert.alert-success {
+    display: none;
+}
+
+.comments .video_comments_item {
+    color: #fff;
+}
+
+#comment-edit-form {
+    display: none;
+}
+
+#comment-edit-form .alert.alert-danger {
+    display: none;
+}
+
+#comment-edit-form #comment-edit {
+    padding-right: 2.5rem;
+}
+
+.order-13 { order: 13; }
+.order-14 { order: 14; }
+.order-15 { order: 15; }
+.order-16 { order: 16; }
+.order-17 { order: 17; }
+.order-18 { order: 18; }
+
+@media (max-width: 49.99rem) {
+    .video-detail-site .comments .comment-box .btn-comment-submit {
+        right: 0.6rem;
+        bottom: 0.6rem;
+        padding: 0.22rem 0.62rem;
+        font-size: 0.7rem;
+        font-weight: 500;
+        line-height: 1.2;
+        border-radius: 0.5rem;
+    }
+}
+
+@media (min-width: 50rem) {
+    .video-detail-site .comments .comment-box .btn-comment-submit {
+        right: 1.75rem;
+        bottom: 1.75rem;
+        padding: 0.32rem 1rem;
+        font-size: 1.1rem;
+        font-weight: 500;
+        line-height: 1.2;
+        border-radius: 1rem;
+    }
+}
+
+@media (max-width: 51.2rem) {
+    .video-detail-site .adaptation .fine-wrap .list {
+        margin: 0 -0.4rem 0 0;
+        gap: 0.62rem 0.4rem;
+    }
+    .video-detail-site .adaptation .fine-wrap .list .fine {
+        width: calc((100% - 0.8rem) / 3);
+        max-width: calc((100% - 0.8rem) / 3);
+        flex: 0 0 calc((100% - 0.8rem) / 3);
+        height: 1.6rem;
+        margin: 0;
+        padding: 0.2rem 0.35rem;
+        box-sizing: border-box;
+    }
+    .video-detail-site .adaptation .fine-wrap .list .fine .img {
+        width: 1.23rem;
+        height: 1.23rem;
+        margin: 0 0.35rem 0 0;
+        flex-shrink: 0;
+    }
+    .video-detail-site .adaptation .fine-wrap .list .fine .name {
+        font-size: 0.7rem;
+        line-height: 1.2;
+    }
+    .video-detail-site .adaptation .fine-wrap .list .fine .icon {
+        width: 0.77rem;
+        height: 0.77rem;
+        margin-left: 0.25rem;
+        flex-shrink: 0;
+    }
+}

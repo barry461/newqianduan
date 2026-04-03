@@ -1,0 +1,11 @@
+{
+    "name": "91jav",
+    "private": true,
+    "scripts": {
+        "format": "find view -name '*.tpl' -exec js-beautify -r -s 4 --type html {} \\;",
+        "format:video-detail": "js-beautify -r -s 4 --type html view/@pages/home/video-detail.tpl"
+    },
+    "devDependencies": {
+        "js-beautify": "^1.15.4"
+    }
+}

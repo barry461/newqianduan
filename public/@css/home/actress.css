@@ -1,0 +1,256 @@
+
+
+.actress-list-site {
+    padding-top: 3rem;
+}
+
+.actress-list-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 5rem;
+    padding: 1rem 0;
+}
+
+.actress-list-title {
+    font-size: 1.2rem;
+    color: #fff;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1;
+}
+
+.actress-list-subtitle {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 500;
+    margin: 0.3rem 0;
+}
+
+.actress-list-count {
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.actress-list-site .sorting-nav {
+    text-align: center;
+    padding-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.actress-list-site .sorting-nav-list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.actress-list-site .sorting-nav-list li {
+    display: inline-block;
+    margin: 0.3rem;
+}
+
+.actress-list-site .sorting-nav-list li a {
+    position: relative;
+    padding: 0.25rem 0.6rem;
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+    font-size: 0.8rem;
+}
+
+.actress-list-site .sorting-nav-list li a::before {
+    content: '';
+    position: absolute;
+    background: #ffbc01;
+    left: 50%;
+    bottom: 0;
+    width: 0;
+    height: 0.1333rem;
+    border-radius: 6.6667rem;
+    transition: all .3s;
+    transform: translateX(-50%);
+    opacity: 0;
+}
+
+.actress-list-site .sorting-nav-list li.active a,
+.actress-list-site .sorting-nav-list li:hover a {
+    color: #fff;
+}
+
+.actress-list-site .sorting-nav-list li.active a::before,
+.actress-list-site .sorting-nav-list li:hover a::before {
+    width: 60%;
+    opacity: 1;
+}
+
+.actress-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.8rem;
+}
+
+.actress-grid-item {
+    min-width: 0;
+}
+
+.actress-item-link {
+    display: block;
+    text-decoration: none;
+    padding: 0.4rem;
+    border-radius: 0.4rem;
+    transition: background .2s;
+}
+
+.actress-item-link:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.actress-item-media {
+    display: flex;
+    align-items: center;
+}
+
+.actress-item-avatar {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.actress-item-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.actress-item-text-avatar {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.6);
+    flex-shrink: 0;
+}
+
+.actress-item-detail {
+    padding-left: 0.5rem;
+    min-width: 0;
+}
+
+.actress-item-name {
+    color: #b8babc;
+    font-size: 0.7rem;
+    font-weight: 500;
+    margin: 0 0 0.2rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+}
+
+.actress-item-link:hover .actress-item-name {
+    color: #fff;
+}
+
+.actress-item-count {
+    color: #5e5d5a;
+    font-size: 0.65rem;
+}
+
+@media (max-width: 51.2rem) {
+    .actress-list-site {
+        padding-top: 10rem;
+    }
+
+    .actress-list-title {
+        font-size: 1.6rem;
+    }
+
+    .actress-list-subtitle {
+        font-size: 1.3rem;
+    }
+
+    .actress-list-count {
+        font-size: 1.1rem;
+    }
+
+    .actress-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+
+    .actress-item-avatar,
+    .actress-item-text-avatar {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    .actress-item-text-avatar {
+        font-size: 2.5rem;
+    }
+
+    .actress-item-name {
+        font-size: 1.3rem;
+    }
+
+    .actress-item-count {
+        font-size: 1.1rem;
+    }
+
+    .actress-list-site .sorting-nav-list li a {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 29.8667rem) {
+    .actress-list-site {
+        padding-top: 12rem;
+    }
+
+    .actress-list-title {
+        font-size: 1.8rem;
+    }
+
+    .actress-list-subtitle {
+        font-size: 1.4rem;
+    }
+
+    .actress-list-count {
+        font-size: 1.2rem;
+    }
+
+    .actress-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .actress-item-avatar,
+    .actress-item-text-avatar {
+        width: 5rem;
+        height: 5rem;
+    }
+
+    .actress-item-text-avatar {
+        font-size: 2rem;
+    }
+
+    .actress-item-name {
+        font-size: 1.4rem;
+    }
+
+    .actress-item-count {
+        font-size: 1.2rem;
+    }
+
+    .actress-list-site .sorting-nav-list li a {
+        font-size: 1.5rem;
+    }
+}

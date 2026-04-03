@@ -1,0 +1,319 @@
+
+.tags-detail-site .content-header {
+    padding-top: 2.1rem;
+}
+
+.tags-detail-site .content-header .container {
+    padding-bottom: 1.5rem;
+    padding-top: 0;
+}
+
+.tags-detail-site .content-header .ad-wrap {
+    margin-top: 0;
+}
+
+.tags-detail-site .content-header .ad-wrap .img:first-child {
+    margin-top: 0;
+}
+
+.tags-detail-site .tab_desc {
+    margin-bottom: 4.5rem;
+    font-size: 1.0725rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.tags-detail-site .tab_desc h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 0.8rem 0;
+}
+
+.tags-detail-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 5rem;
+    padding: 1rem 0;
+}
+
+.tags-detail-title {
+    font-size: 1.2rem;
+    color: #fff;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1;
+}
+
+.tags-detail-count {
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.4);
+    margin-top: 0.3rem;
+}
+
+.tags-detail-desc {
+    text-align: center;
+    padding: 0 1rem 1rem;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.7rem;
+}
+
+.tags-detail-desc-label {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 600;
+    margin: 0 0 0.2rem;
+    display: inline;
+}
+
+.tags-detail-desc-text {
+    font-size: 0.7rem;
+}
+
+.tags-detail-site .theme-detail-sort-nav {
+    text-align: center;
+    padding-top: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.tags-detail-site .theme-detail-sort-nav .sorting-nav-list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.tags-detail-site .theme-detail-sort-nav .sorting-nav-list li {
+    display: inline-block;
+    margin: 0 0.8rem;
+}
+
+.tags-detail-site .theme-detail-sort-nav .sorting-nav-list li a {
+    display: inline-block;
+    padding: 0.4rem 0;
+    color: rgba(255, 255, 255, 0.6) !important;
+    text-decoration: none !important;
+    font-size: 0.9333rem;
+    border-bottom: 0.1333rem solid transparent;
+    border-radius: 0 0 0.1333rem 0.1333rem;
+    transition: color .3s, border-color .3s;
+}
+
+.tags-detail-site .theme-detail-sort-nav .sorting-nav-list li a:visited {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.tags-detail-site .theme-detail-sort-nav .sorting-nav-list li a::before {
+    display: none !important;
+}
+
+.tags-detail-site .theme-detail-sort-nav .sorting-nav-list li.active a {
+    color: #ffbc01 !important;
+    border-bottom-color: #ffbc01;
+}
+
+.tags-detail-site .theme-detail-sort-nav .sorting-nav-list li:hover a {
+    color: rgba(255, 255, 255, 0.9) !important;
+    border-bottom-color: rgba(255, 255, 255, 0.5);
+}
+
+.tags-detail-site #list_videos_common_videos_list {
+    padding-top: 2.5rem;
+}
+
+.tags-detail-site .video-card-meta {
+    font-size: 0.65rem;
+    color: rgba(255, 255, 255, 0.5);
+    margin: 0.2rem 0 0;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.tags-detail-site .video-card-meta .meta-views::before,
+.tags-detail-site .video-card-meta .meta-likes::before {
+    content: '';
+    display: inline-block;
+    width: 0.75rem;
+    height: 0.75rem;
+    margin-right: 0.15rem;
+    vertical-align: -0.1em;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.tags-detail-site .video-card-meta .meta-views::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='rgba(255,255,255,0.5)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E");
+}
+
+.tags-detail-site .video-card-meta .meta-likes::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='rgba(255,255,255,0.5)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'/%3E%3C/svg%3E");
+}
+
+@media (max-width: 66.132rem) {
+    .tags-detail-site .content-header {
+        padding-top: 1rem;
+    }
+}
+
+@media (max-width: 51.2rem) {
+    .tags-detail-site {
+        padding-top: 0.1rem;
+    }
+    .tags-detail-site .content-header {
+        padding-top: 0.5rem;
+    }
+
+    .tags-detail-site .content-header h1,
+    .tags-detail-site .title-with-avatar h1 {
+        font-size: 1.6rem;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+    
+    .tags-detail-site.theme-detail-site .content-header h1,
+    .tags-detail-site.theme-detail-site .title-with-avatar h1 {
+        font-size: 1.07rem;
+    }
+    
+    .tags-detail-site.theme-detail-site .tab_desc {
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.5);
+    }
+    .tags-detail-site .title-with-avatar .fs-2 {
+        font-size: 0.8667rem;
+    }
+    .tags-detail-site .title-with-avatar .title-box {
+        margin: 1.5rem;
+    }
+    .tags-detail-site .tab_desc h2 {
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin: 0 0 0.5rem 0;
+        line-height: 1.4;
+    }
+    .tags-detail-site .tab_desc {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.8);
+        margin-bottom: 1.5rem;
+    }
+    .tags-detail-site .theme-detail-sort-nav {
+        margin-bottom: 1rem;
+        padding-top: 1rem;
+        margin-top: 0;
+    }
+    
+    .tags-detail-site.theme-detail-site .theme-detail-sort-nav .sorting-nav-list li {
+        margin: 0 0.62rem;
+    }
+    .tags-detail-site.theme-detail-site .theme-detail-sort-nav .sorting-nav-list li a {
+        padding: 0.31rem 0;
+    }
+
+    .tags-detail-title {
+        font-size: 1.6rem;
+    }
+
+    .tags-detail-count {
+        font-size: 1.1rem;
+    }
+
+    .tags-detail-desc {
+        font-size: 1.1rem;
+    }
+
+    .tags-detail-desc-label {
+        font-size: 1.2rem;
+    }
+
+    .tags-detail-desc-text {
+        font-size: 1.1rem;
+    }
+    .tags-detail-site .theme-detail-sort-nav .sorting-nav-list li a {
+        font-size: 1rem;
+    }
+
+    .tags-detail-site .video-card-meta {
+        font-size: 1.1rem;
+    }
+
+    .tags-detail-site .video-card-meta .meta-views::before,
+    .tags-detail-site .video-card-meta .meta-likes::before {
+        width: 1.1rem;
+        height: 1.1rem;
+    }
+}
+
+@media (max-width: 29.8667rem) {
+    .tags-detail-site {
+        padding-top: 0.1rem;
+    }
+    .tags-detail-site .content-header {
+        padding-top: 0.5rem;
+    }
+
+    .tags-detail-title {
+        font-size: 1.8rem;
+    }
+    
+    .tags-detail-site.theme-detail-site .content-header h1,
+    .tags-detail-site.theme-detail-site .title-with-avatar h1 {
+        font-size: 1.2rem;
+    }
+    
+    .tags-detail-site.theme-detail-site .tab_desc {
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.5);
+    }
+
+    .tags-detail-count {
+        font-size: 1.2rem;
+    }
+
+    .tags-detail-desc {
+        font-size: 1.2rem;
+    }
+
+    .tags-detail-desc-label {
+        font-size: 1.4rem;
+    }
+
+    .tags-detail-desc-text {
+        font-size: 1.2rem;
+    }
+
+    .tags-detail-site .theme-detail-sort-nav .sorting-nav-list li {
+        margin: 0 0.5rem;
+    }
+    
+    .tags-detail-site.theme-detail-site .theme-detail-sort-nav .sorting-nav-list li {
+        margin: 0 0.38rem;
+    }
+    .tags-detail-site.theme-detail-site .theme-detail-sort-nav .sorting-nav-list li a {
+        padding: 0.31rem 0;
+    }
+
+    .tags-detail-site .tab_desc {
+        font-size: 1rem;
+    }
+    .tags-detail-site .tab_desc h2 {
+        font-size: 1.2rem;
+    }
+    .tags-detail-site .theme-detail-sort-nav .sorting-nav-list li a {
+        font-size: 1rem;
+    }
+
+    .tags-detail-site .video-card-meta {
+        font-size: 1.2rem;
+    }
+
+    .tags-detail-site .video-card-meta .meta-views::before,
+    .tags-detail-site .video-card-meta .meta-likes::before {
+        width: 1.2rem;
+        height: 1.2rem;
+    }
+}

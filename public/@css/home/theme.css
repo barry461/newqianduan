@@ -1,0 +1,30 @@
+
+
+@media (max-width: 51.2rem) {
+    .theme-site {
+        padding-top: 0.1rem;
+    }
+
+    .theme-site .content-header h1,
+    .theme-site .title-with-avatar h1 {
+        font-size: 1.6rem;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+
+    .theme-site .title-with-avatar .title-box {
+        margin: 1.5rem;
+    }
+
+    .theme-site .sorting-nav {
+        margin-bottom: 1rem;
+        padding-top: 1rem;
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 29.8667rem) {
+    .theme-site {
+        padding-top: 0.1rem;
+    }
+}

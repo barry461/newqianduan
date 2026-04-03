@@ -1,0 +1,318 @@
+
+
+.article-site {
+    padding-top: 3rem;
+}
+
+.article-header {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.video-info .info-header .header-left {
+    text-align: center;
+}
+
+.comments .comment-list .alert.alert-success {
+    display: none;
+}
+
+.comments .comment-list h3.sub-title {
+    font-size: 1.54rem;
+}
+
+.article-header-title {
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.text-content {
+    padding: 0 0.5rem;
+}
+
+.text-content,
+.text-content a,
+.text-content p,
+.text-content div,
+.text-content h1,
+.text-content h2,
+.text-content h3,
+.text-content h4,
+.text-content strong,
+.text-content em,
+.text-content span {
+    font-size: 0.93rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.8;
+    margin: 0;
+    font-weight: 400;
+}
+
+.text-content p {
+    margin: 0 0 0.8rem 0;
+}
+
+.text-content strong {
+    color: #fff;
+    font-weight: 600;
+}
+
+.text-content a {
+    color: #ffbc01 !important;
+    text-decoration: none;
+}
+
+.text-content a:hover {
+    text-decoration: underline;
+}
+
+.text-content a.btn {
+    font-family: 'FontAwesome';
+    background: #dbe7ff;
+    color: #212121;
+    padding: 0.5rem 1.3rem;
+    border-radius: 0.3rem;
+    text-decoration: none;
+}
+
+.text-content .markdown-body {
+    background: transparent;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.text-content .markdown-body h1 {
+    font-size: 1.45rem;
+    color: #fff;
+    font-weight: 700;
+    margin: 0.8rem 0 0.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.12rem solid rgba(255, 255, 255, 0.9);
+}
+
+.text-content .markdown-body h2 {
+    font-size: 1.24rem;
+    color: #fff;
+    font-weight: 600;
+    margin: 1rem 0 0.5rem;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.text-content .markdown-body h3 {
+    font-size: 1.12rem;
+    color: #fff;
+    font-weight: 600;
+    margin: 0.8rem 0 0.4rem;
+}
+
+.text-content .markdown-body h4 {
+    font-size: 1.03rem;
+    color: #fff;
+    font-weight: 600;
+    margin: 0.6rem 0 0.3rem;
+}
+
+.text-content .markdown-body hr {
+    border-color: rgba(255, 255, 255, 0.15);
+    margin: 1rem 0;
+}
+
+.text-content .markdown-body blockquote {
+    padding: 0 0.8rem;
+    border-left: 0.2rem solid #ffbc01;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 0.3rem;
+    margin: 0.5rem 0;
+}
+
+.text-content .markdown-body blockquote p {
+    margin-bottom: 0.5rem;
+    padding: 0.2rem 0;
+}
+
+.text-content .markdown-body h3 a {
+    font-size: 1em;
+}
+
+@media (max-width: 51.2rem) {
+    .article-site {
+        padding-top: 10rem;
+    }
+
+    .article-header-title {
+        font-size: 2.4rem;
+    }
+
+    .adaptation .fine-wrap .title {
+        font-size: 0.8rem;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+    .adaptation .fine-wrap .list {
+        margin: 0 -0.4rem 0 0;
+    }
+    .adaptation .fine-wrap .list .fine {
+        width: calc(35% - 0.8rem);
+        height: 1.6rem;
+        margin: 0 0.4rem 0.62rem 0; 
+        padding: 0.3rem 0.4rem;
+    }
+    .adaptation .fine-wrap .list .fine .img {
+        width: 1.23rem;
+        height: 1.23rem;
+        margin: 0 0.4rem 0 0;
+        flex-shrink: 0;
+    }
+    .adaptation .fine-wrap .list .fine .name {
+        font-size: 0.7rem;
+        flex: 1;
+        min-width: 0;
+    }
+    .adaptation .fine-wrap .list .fine .icon {
+        width: 0.77rem;
+        height: 0.77rem;
+        margin-left: 0.3rem;
+        flex-shrink: 0;
+    }
+
+    .comments .video_comments_item {
+        font-size: 0.8rem;
+    }
+    .comments .comment-list h3.sub-title {
+        font-size: 1.2rem;
+    }
+    .comments .comment-box textarea {
+        height: 10rem;
+        padding: 0.85rem 1rem 1rem;
+        margin-bottom: 1.6rem;
+        font-size: 0.9rem;
+    }
+    .comments .comment-box .btn-comment-submit {
+        right: 0.67rem;
+        bottom: 0.67rem;
+        padding: 0.27rem 0.73rem 0.27rem;
+        font-size: 0.8rem;
+        border-radius: 0.67rem;
+    }
+
+    .text-content,
+    .text-content a,
+    .text-content p,
+    .text-content div,
+    .text-content h1,
+    .text-content h2,
+    .text-content h3,
+    .text-content h4,
+    .text-content strong,
+    .text-content em,
+    .text-content span {
+        font-size: 0.975rem;
+        line-height: 1.8;
+    }
+
+    .text-content p {
+        margin: 0 0 1.5rem 0;
+    }
+
+    .text-content .markdown-body h1 {
+        font-size: 1.3rem;
+    }
+
+    .text-content .markdown-body h2 {
+        font-size: 1.17rem;
+    }
+
+    .text-content .markdown-body h3 {
+        font-size: 1.04rem;
+    }
+}
+
+@media (max-width: 29.8667rem) {
+    .article-site {
+        padding-top: 12rem;
+    }
+
+    .article-header-title {
+        font-size: 2.4rem;
+    }
+
+    .adaptation .fine-wrap .title {
+        font-size: 0.8rem;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+    .adaptation .fine-wrap .list {
+        margin: 0 -0.4rem 0 0;
+    }
+    .adaptation .fine-wrap .list .fine {
+        width: calc(35% - 0.8rem);
+        height: 1.6rem;
+        margin: 0 0.4rem 0.62rem 0; 
+        padding: 0.3rem 0.4rem;
+    }
+    .adaptation .fine-wrap .list .fine .img {
+        width: 1.23rem;
+        height: 1.23rem;
+        margin: 0 0.4rem 0 0;
+        flex-shrink: 0;
+    }
+    .adaptation .fine-wrap .list .fine .name {
+        font-size: 0.7rem;
+        flex: 1;
+        min-width: 0;
+    }
+    .adaptation .fine-wrap .list .fine .icon {
+        width: 0.77rem;
+        height: 0.77rem;
+        margin-left: 0.3rem;
+        flex-shrink: 0;
+    }
+
+    .comments .video_comments_item {
+        font-size: 0.8rem;
+    }
+    .comments .comment-list h3.sub-title {
+        font-size: 1.2rem;
+    }
+    .comments .comment-box textarea {
+        height: 10rem;
+        padding: 0.85rem 1rem 1rem;
+        margin-bottom: 1.6rem;
+        font-size: 0.9rem;
+    }
+    .comments .comment-box .btn-comment-submit {
+        right: 0.67rem;
+        bottom: 0.67rem;
+        padding: 0.27rem 0.73rem 0.27rem;
+        font-size: 0.8rem;
+        border-radius: 0.67rem;
+    }
+
+    .text-content,
+    .text-content a,
+    .text-content p,
+    .text-content div,
+    .text-content h1,
+    .text-content h2,
+    .text-content h3,
+    .text-content h4,
+    .text-content strong,
+    .text-content em,
+    .text-content span {
+        font-size: 1.04rem;
+    }
+
+    .text-content .markdown-body h1 {
+        font-size: 1.43rem;
+    }
+
+    .text-content .markdown-body h2 {
+        font-size: 1.3rem;
+    }
+
+    .text-content .markdown-body h3 {
+        font-size: 1.17rem;
+    }
+}
